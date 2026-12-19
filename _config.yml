@@ -1,0 +1,15 @@
+title: 한아림 그림책 포트폴리오
+description: 어린이 그림책 작가 · 일러스트레이터 한아림의 포트폴리오. 대표작 『보미와 길 잃은 별』과 작업 이력을 소개합니다.
+lang: ko
+
+# GitHub Pages 주소 설정 (저장소를 만든 뒤 아래 두 줄을 채우세요)
+# 프로젝트 사이트:  url: "https://내계정.github.io"   baseurl: "/저장소이름"
+# 사용자 사이트(저장소 이름이 내계정.github.io):  baseurl: ""
+url: "https://pure7712-sketch.github.io"
+baseurl: "/arim-portfolio"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
