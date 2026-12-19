@@ -121,7 +121,7 @@ layout: default
         {% if p.thumbnail %}
         <img src="{{ p.thumbnail | relative_url }}" alt="{{ p.title }}">
         {% else %}
-        <div class="ph {{ p.tone | default: 'g1' }}">{{ p.mark | default: p.title | slice: 0 }}<small>{{ p.category }}</small></div>
+        <div class="ph {{ p.tone | default: 'g1' }}">{% include card-art.html name=p.icon label=p.title %}<small>{{ p.category }}</small></div>
         {% endif %}
         <div class="card-body">
           <span class="yr">{{ p.year }}</span>

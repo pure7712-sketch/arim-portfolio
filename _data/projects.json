@@ -56,7 +56,8 @@
       "images": [],
       "attachment": null,
       "mark": "숲",
-      "tone": "g1"
+      "tone": "g1",
+      "icon": "forest"
     },
     {
       "id": "emotion-cards",
@@ -80,7 +81,8 @@
       "images": [],
       "attachment": null,
       "mark": "감",
-      "tone": "g2"
+      "tone": "g2",
+      "icon": "emotion"
     },
     {
       "id": "reading-worksheet",
@@ -103,7 +105,8 @@
       "images": [],
       "attachment": null,
       "mark": "독",
-      "tone": "g3"
+      "tone": "g3",
+      "icon": "worksheet"
     },
     {
       "id": "library-mural",
@@ -126,7 +129,8 @@
       "images": [],
       "attachment": null,
       "mark": "벽",
-      "tone": "g4"
+      "tone": "g4",
+      "icon": "mural"
     }
   ]
 }
